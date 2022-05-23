@@ -17,9 +17,9 @@
 * tasks have name, team member assignee, priority (low, medium high), status(incomplete, in progress, complete), due date, content (description)
 
 ## 4. Teams 
-* logged in users can can create a team
-* logged in users can can view teams/team members
-* project owner can edit/delete team members by username
+* logged in users can create a team
+* logged in users can view teams/team members
+* team owner can edit/delete team members by username
 * teams are created through the teams feature, can add as many team members as you’d like through username
 * teams have name, team members
 * can view teams through teams feature on sidebar
