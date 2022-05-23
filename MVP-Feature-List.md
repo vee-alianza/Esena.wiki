@@ -14,8 +14,7 @@
 
 ## 3. Tasks
 * logged in users can create, view, edit/delete a task to their project
-Tasks have name, team member assignee, priority (low, medium high), status(incomplete, in progress, complete), due date, content (description)
-
+* tasks have name, team member assignee, priority (low, medium high), status(incomplete, in progress, complete), due date, content (description)
 
 ## 4. Teams 
 * logged in users can can create a team
