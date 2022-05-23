@@ -27,7 +27,7 @@
 
 ## 5. Profile for each user
 * profiles contain public/private tasks of that user
-* name, username, description/bio 
+* a user may edit their name, username, description/bio 
 * team members can see user’s public tasks on that profile
 
 ## 6. Production README
