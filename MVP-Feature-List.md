@@ -38,7 +38,7 @@
 
 ### Calendar
 * logged in users can view the tasks they are assigned
-* task bar lengths are shown on calendar from today to the due date
+* task bar lengths are shown on calendar from max(today, assigned date) to the due date
 * task bars show the name of the task
 * clicking the task bar should open the task modal where you can edit the task
 
