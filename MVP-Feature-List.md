@@ -1,13 +1,13 @@
 ## 1. New account creation, login, and guest/demo login
-* sign-up, login, log out
-* demo login
-* Users can't use any features without signing up and logging in
-* Logged in users are directed to the home page.
-* Logged out users are directed to the splash page.
+* Users can sign-up, login, and log out
+* Demo Login
+* Users can't use _any_ features without signing up and logging in
+* Logged in users are directed to the home page
+* Logged out users are directed to the splash page
 
 ## 2. Projects
-* logged in users can browse all projects they’ve created and are a member of
-* logged in users can create, edit, and delete a project 
+* Users can browse all projects they’ve created and are a member of
+* Users can (CREATE) (EDIT) and (DELETE) a project 
 - projects have name, description, timeline, priority (low, medium high), team assignment (select dropdown menu of teams current user is a member of), public/private
 - projects progress show on overview page.
 * can mark a project as completed, which then gets classified as “archived”
