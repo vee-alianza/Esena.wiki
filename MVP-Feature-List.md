@@ -9,9 +9,9 @@
 * Users can browse all projects they’ve created and are a member of
 * Users can (CREATE) (EDIT) and (DELETE) a project 
   * Projects have the following attributes: 
-      * name, description, timeline, priority (low, medium high), team assignment (select dropdown menu of teams current user is a member of), public/private
-- projects progress show on overview page.
-* can mark a project as completed, which then gets classified as “archived”
+      * Name, Description, Timeline, Priority (low, medium high), Team Assignment (select dropdown menu of teams current user is a member of), Public/Private
+* Projects progress (% completion) show on project overview and home page.
+* Users can mark a project as "completed", which then gets classified as “archived”
 
 ## 3. Tasks
 * logged in users can create, view, edit/delete a task to their project
