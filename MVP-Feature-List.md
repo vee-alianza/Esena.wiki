@@ -8,7 +8,7 @@
 ## 2. Projects
 * Users can browse all projects they’ve created and are a member of
 * Users can (CREATE) (EDIT) and (DELETE) a project 
-** projects have name, description, timeline, priority (low, medium high), team assignment (select dropdown menu of teams current user is a member of), public/private
+* * projects have name, description, timeline, priority (low, medium high), team assignment (select dropdown menu of teams current user is a member of), public/private
 - projects progress show on overview page.
 * can mark a project as completed, which then gets classified as “archived”
 
