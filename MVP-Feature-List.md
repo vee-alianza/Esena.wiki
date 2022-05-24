@@ -19,18 +19,21 @@
     * Name, Team Member Assignee, Priority (low, medium high), Status(incomplete, in progress, complete), Due Date, Content (description)
 
 ## 4. Teams 
-* logged in users can create a team
-* logged in users can view teams/team members
-* team owner can edit/delete team members by username
-* teams are created through the teams feature, can add as many team members as you’d like through username
-* teams have name, team members
-* can view teams through teams feature on sidebar
-* can edit/delete team
+* Users can (CREATE) and view (READ) teams/team members
+* User that created the Team (team owner) can (EDIT) and (DELETE) team members by username
+* Teams are created through the teams feature. Users can add as many team members as they wish through username
+  * Teams have following attributes: 
+    * Name, Team Members
+* Users can view teams through teams feature on sidebar
+* Users can (EDIT) and (DELETE) the entire Team
 
 ## 5. Profile for each user
-* profiles contain public/private tasks of that user
-* a user may edit their name, username, description/bio 
-* team members can see user’s public tasks on that profile
+* Profile is auto-generated upon sign-up
+* Profiles contain the following attributes: 
+  * public/private tasks of that user
+  * name, username, description/bio 
+* Users may (EDIT) their profile
+* Team members can see user’s public tasks on that profile
 
 ## 6. Production README
 
@@ -39,12 +42,12 @@
 ## Bonus: 
 
 ### Calendar
-* logged in users can view the tasks they are assigned
-* task bar lengths are shown on calendar from max(today, assigned date) to the due date
-* task bars show the name of the task
+* Users can view the tasks they are assigned
+* Task bar lengths are shown on calendar from max(today, assigned date) to the due date
+* Task bars show the name of the task
 * clicking the task bar should open the task modal where you can edit the task
 
 ### Comments on tasks
-* logged in users can post comments on a task
-* logged in users can edit/delete their own comments
-* all users can view comments on tasks 
+* Users can post comments on a task
+* Users can edit/delete their own comments
+* Users can view comments on tasks 
