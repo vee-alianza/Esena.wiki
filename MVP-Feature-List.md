@@ -19,13 +19,10 @@
     * Name, Team Member Assignee, Priority (low, medium high), Status(incomplete, in progress, complete), Due Date, Content (description)
 
 ## 4. Teams 
-* Users can (CREATE) and view (READ) teams/team members
-* User that created the Team (team owner) can (EDIT) and (DELETE) team members by username
-* Teams are created through the teams feature. Users can add as many team members as they wish through username
-  * Teams have following attributes: 
-    * Name, Team Members
-* Users can view teams through teams feature on sidebar
-* Users can (EDIT) and (DELETE) the entire Team
+* Users can (CREATE) and view (READ) teams/team members of their own project or any public project
+* User that created the Team (team owner) can (EDIT) and (DELETE) team members by username or email address
+* Teams are created through the project creation. Users can add as many team members as they wish through username or email address
+* Users can view teams by navigating to the project overview and viewing the team members assigned to the project
 
 ## 5. Profile for each user
 * Profile is auto-generated upon sign-up
