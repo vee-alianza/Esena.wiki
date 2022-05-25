@@ -76,111 +76,111 @@ As an authorized user, I should be able to create a project.
 * Acceptance Criteria:
   * There should be a form modal with appropriate fields as described above
   * All fields are required
-The form should clearly indicate what type of data is required (should be placeholders in the fields describing what to input)
-If the form is submitted with incorrect input, the form should be rendered with error messages and pre-populated input fields with previous values
-Submit and Cancel buttons at the bottom of the form
-Can click outside of the form modal to close the modal
-If the form is submitted without any errors, the user should be redirected to the project page
+  * The form should clearly indicate what type of data is required (should be placeholders in the fields describing what to input)
+  * If the form is submitted with incorrect input, the form should be rendered with error messages and pre-populated input fields with previous values
+  * Submit and Cancel buttons at the bottom of the form
+  * Can click outside of the form modal to close the modal
+  * If the form is submitted without any errors, the user should be redirected to the project page
 
 ### View Project 
 As an authorized user, I should be able to view the project details on the project page. 
-The project page should have an overview tab and a tasks tab
-The overview tab should show the following details:
-Description
-Priority
-Status
-Progress Bar
-Teammates
-The tasks tab should show a table with the following columns:
-Task Name
-Assignee
-Due Date
-Priority
-Status
-Acceptance Criteria:
-The description page should show the pre-populated value of the Project object
-The Progress Bar should show a percentage as Completed Tasks / Total Tasks
-Teammates should be displayed with their full name with their occupation
-There should be an edit option (if i am the project owner) that to add or remove team members as described in the Team User Stories
+* The project page should have an overview tab and a tasks tab
+   * The overview tab should show the following details:
+      * Description
+      * Priority
+      * Status
+      * Progress Bar
+      * Teammates
+   * The tasks tab should show a table with the following columns:
+      * Task Name
+      * Assignee
+      * Due Date
+      * Priority
+      * Status
+* Acceptance Criteria:
+  * The description page should show the pre-populated value of the Project object
+  * The Progress Bar should show a percentage as Completed Tasks / Total Tasks
+  * Teammates should be displayed with their full name with their occupation
+    * There should be an edit option (if i am the project owner) that to add or remove team members as described in the Team User Stories
 
 
 ### Update Project
 As an authorized user and project owner, I should be able to edit the project details on the project page. 
-The project page should have a 3 dot menu on the header with options to edit or delete the project
-Acceptance Criteria:
-Clicking on the edit option from the header brings up the edit project form modal where I can edit every attribute of the project
-Option to mark as completed (only project owner)
-Form validations
-Clicking on the edit teammate option brings up a form to add or remove teammates
+* The project page should have a 3 dot menu on the header with options to edit or delete the project
+* Acceptance Criteria:
+  * Clicking on the edit option from the header brings up the edit project form modal where I can edit every attribute of the project
+  * Option to mark as completed (only project owner)
+  * Form validations
+  * Clicking on the edit teammate option brings up a form to add or remove teammates
 
 
 ### Delete Project
 As an authorized user and project owner, I should be able to delete the project on the project page. 
-Acceptance Criteria:
-To delete the project, we can click on the delete option to delete the project on the project overview page. 
-Clicking on the delete button should trigger the confirmation modal to confirm if we want to delete the project
-Deleting the project deletes the team 
+* Acceptance Criteria:
+  * To delete the project, we can click on the delete option to delete the project on the project overview page. 
+  * Clicking on the delete button should trigger the confirmation modal to confirm if we want to delete the project
+  * Deleting the project deletes the team 
 
 # Tasks
 ### Create Task
 As an authorized user I should be able to create a new task on a project, so that I can create a task to be completed  
-In the project page, on the tasks tab, above the table, there is an “add task” button which prompts the task form modal
-In the project creation form, I should be able to set the following attributes:
-Name (Input Field)
-Description (Textarea Field)
-Assignee (select dropdown of to yourself or team members that belong to this project)
-Due Date (calendar dropdown)
-Priority (Low, Medium, High) (select dropdown)
-Status (off track, at risk, on track) (select dropdown)
-Acceptance Criteria:
-There should be a form modal with appropriate fields as described above
-All fields are required
-The form should clearly indicate what type of data is required (should be placeholders in the fields describing what to input)
-If the form is submitted with incorrect input, the form should be rendered with error messages and pre-populated input fields with previous values
-Submit and Cancel buttons at the bottom of the form
-Can click outside of the form modal to close the modal
-If the form is submitted without any errors, the user should be redirected to the project page
+* In the project page, on the tasks tab, above the table, there is an “add task” button which prompts the task form modal
+  * In the project creation form, I should be able to set the following attributes:
+    * Name (Input Field)
+    * Description (Textarea Field)
+    * Assignee (select dropdown of to yourself or team members that belong to this project)
+    * Due Date (calendar dropdown)
+    * Priority (Low, Medium, High) (select dropdown)
+    * Status (off track, at risk, on track) (select dropdown)
+* Acceptance Criteria:
+  * There should be a form modal with appropriate fields as described above
+  * All fields are required
+  * The form should clearly indicate what type of data is required (should be placeholders in the fields describing what to input)
+  * If the form is submitted with incorrect input, the form should be rendered with error messages and pre-populated input fields with previous values
+  * Submit and Cancel buttons at the bottom of the form
+  * Can click outside of the form modal to close the modal
+  * If the form is submitted without any errors, the user should be redirected to the project page
 
 ### View Task
 As an authorized user, I should be able to view all tasks on a project and completed tasks of other users.
-There will be a tab titled “Tasks” with two sections
-In Progress
-This sections displays a table with task details:
-Task Name
-Assignee
-Due Date
-Priority
-Status
-Edit / Delete icons on each row
-Completed
-This section displays a table with task details:
-Task Name
-Assignee
-Due Date
-Status (Completed only)
-Acceptance Criteria:
-The table should be clearly spaced and formatted to display all ongoing tasks of that project
-The in progress table should have 5 columns
-The completed table should have 4 columns
+* There will be a tab titled “Tasks” with two sections
+   * In Progress
+      * This sections displays a table with task details:
+         * Task Name
+         * Assignee
+         * Due Date
+         * Priority
+         * Status
+      * Edit / Delete icons on each row
+   * Completed
+      * This section displays a table with task details:
+         * Task Name
+         * Assignee
+         * Due Date
+         * Status (Completed only)
+* Acceptance Criteria:
+  * The table should be clearly spaced and formatted to display all ongoing tasks of that project
+  * The in progress table should have 5 columns
+  * The completed table should have 4 columns
 
 ### Update Task
 As an authorized user, I should be able to edit tasks assigned to me, so I can update or change any task information
-Clicking on the edit icon on the task should prompt the edit task form modal to open
-The form modal should also have an option to “Mark as Completed”
-Marking as completed changes the isCompleted to be True, removes the task from the In Progress table and moves it to the Completed table
-I should be able to edit the following fields:
-Task Name
-Assignee
-Due Date
-Priority
-Status
-Acceptance Criteria:
-There should be edit buttons on each row of the table
-Editing the task should re render the table to display updated fields
-Form modal
-Update Task and Cancel buttons
-Clicking out the form will close the modal
-Appropriate error handling if any should be shown to the user
+* Clicking on the edit icon on the task should prompt the edit task form modal to open
+   * The form modal should also have an option to “Mark as Completed”
+      * Marking as completed changes the isCompleted to be True, removes the task from the In Progress table and moves it to the Completed table
+* I should be able to edit the following fields:
+  * Task Name
+  * Assignee
+  * Due Date
+  * Priority
+  * Status
+* Acceptance Criteria:
+  * There should be edit buttons on each row of the table
+  * Editing the task should re render the table to display updated fields
+  * Form modal
+     * Update Task and Cancel buttons
+     * Clicking out the form will close the modal
+     * Appropriate error handling if any should be shown to the user
 
 ### Delete Task
 As an authorized user, I can delete any tasks assigned to me, so that  I can remove tasks that is not needed
