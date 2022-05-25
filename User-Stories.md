@@ -1,8 +1,8 @@
-### Splash Page
+# Splash Page
 As an unregistered user, I want to be able to see the sign up links, login links, and demo user options in the navigation bar, as well as a summary feature / about.
 * I would like to be informed about what the application generally is and any previews of its features before signing up
 
-
+# Authentication
 ### Sign Up
 As an unregistered user, I want to be able navigate to the sign up route to register for an account
 * I would like to input my full name, email address, password, and confirm password
