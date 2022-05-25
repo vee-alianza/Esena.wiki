@@ -5,6 +5,6 @@ Esena is an application inspired by [Asana](https://asana.com/).
 ## [Features List](https://github.com/vee-alianza/Esena/wiki/MVP-Feature-List)
 List of Esena application features.
 
-## [Database Schema]()
+## [Database Schema](https://drawsql.app/esena/diagrams/esena)
 
 ## [User Stories](https://github.com/vee-alianza/Esena/wiki/User-Stories)
