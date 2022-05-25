@@ -22,7 +22,7 @@
 | description    | text    | not null |
 | startDate    | date    | not null |
 | endDate    | date    | not null |
-| isArchived     | boolean     | unique, not null |
+| isArchived     | boolean     | not null |
 | isPublic    | boolean  | not null |
 | statusId    | integer  | not null |
 | priorityId    | integer  | not null |
@@ -34,7 +34,7 @@
 `tasks = db.relationship("Task, back_populates="project", cascade="all, delete-orphan")`
 `team = db.relationship("Team", back_populates="project", cascade="all, delete-orphan")`
 
-### **`tasks`**
+# **`tasks`**
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | id          | integer   | pk, not null |
@@ -42,11 +42,11 @@
 | description    | text    | not null |
 | isCompleted    | boolean    | not null |
 | createDate    | date    | not null |
-| endDate     | date (3, 256)     | unique, not null |
-| statusId    | int  | not null |
-| priorityId    | int  | not null |
-| assigneeId    | int  | not null |
-| assignerId  | int  | not null |
+| endDate     | date     | not null |
+| statusId    | integer  | not null |
+| priorityId    | integer | not null |
+| assigneeId    | integer  | not null |
+| assignerId  | integer  | not null |
 
 `status = db.relationship("Status", back_populates="tasks")`
 `priority = db.relationship("Priority", back_populates="tasks")`
@@ -54,3 +54,31 @@
 `assignee = db.relationship("User", foreign_keys=[assignee_id])`
 `project = db.relationship("Project", back_populates="tasks")`
 `comments = db.relationship("Comment", back_populates="task", cascade="all, delete-orphan")`
+
+# **`teams`**
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id   | integer   | pk, not null |
+| project_id   | integer   | not null |
+| member_id    | integer  | not null |
+
+`project = db.relationship("Project", back_populates="team")`
+`members = db.relationship("User", back_populates = "teams")`
+
+# **`priorities`**
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id   | integer   | pk, not null |
+| name   | varchar(20)  | unique, not null |
+
+`projects = db.relationship("Project", back_populates="priority")`
+`tasks = db.relationship("Task", back_populates="priority")`
+
+# **`statuses`**
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id   | integer   | pk, not null |
+| name   | varchar(20)  | unique, not null |
+
+`tasks = db.relationship("Task", back_populates="status")`
+`projects = db.relationship("Project", back_populates="status")`
