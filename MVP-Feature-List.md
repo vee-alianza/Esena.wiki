@@ -20,15 +20,15 @@
 
 ## 4. Teams 
 * Users can (CREATE) and view (READ) teams/team members of their own project or any public project
-* User that created the Team (team owner) can (EDIT) and (DELETE) team members by username or email address
-* Teams are created through the project creation. Users can add as many team members as they wish through username or email address
+* User that created the Team (team owner) can (EDIT) and (DELETE) team members by email address
+* Teams are created through the project creation. Users can add as many team members as they wish through email address
 * Users can view teams by navigating to the project overview and viewing the team members assigned to the project
 
 ## 5. Profile for each user
 * Profile is auto-generated upon sign-up
 * Profiles contain the following attributes: 
   * public/private tasks of that user
-  * name, username, description/bio 
+  * name, email address, description/bio 
 * Users may (EDIT) their profile
 * Team members can see user’s public tasks on that profile
 
