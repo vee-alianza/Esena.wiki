@@ -38,7 +38,7 @@
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | id          | integer   | pk, not null |
-| name    | varchar(4, 30)    | not null |
+| name    | varchar(255)    | not null |
 | description    | text    | not null |
 | isCompleted    | boolean    | not null |
 | createDate    | date    | not null |
@@ -47,3 +47,10 @@
 | priorityId    | int  | not null |
 | assigneeId    | int  | not null |
 | assignerId  | int  | not null |
+
+`status = db.relationship("Status", back_populates="tasks")`
+`priority = db.relationship("Priority", back_populates="tasks")`
+`assigner = db.relationship("User", foreign_keys=[assigner_id])`
+`assignee = db.relationship("User", foreign_keys=[assignee_id])`
+`project = db.relationship("Project", back_populates="tasks")`
+`comments = db.relationship("Comment", back_populates="task", cascade="all, delete-orphan")`
