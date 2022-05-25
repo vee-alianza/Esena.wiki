@@ -82,3 +82,15 @@
 
 `tasks = db.relationship("Task", back_populates="status")`
 `projects = db.relationship("Project", back_populates="status")`
+
+# **`comments`**
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id          | integer   | pk, not null |
+| content    | integer    | not null |
+| create_date    | date    | not null |
+| task_id   | integer    | not null |
+| author_id   | integer    | not null |
+
+`task = db.relationship("Task", back_populates="comments")`
+`author = db.relationship("User")`
