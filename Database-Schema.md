@@ -11,7 +11,7 @@
 | email       | varchar (255)     | unique, not null |
 | hashedPassword    | varchar(255)  | not null |
 
-`owned_projects = db.relationship("Project", back_populates="owner")`
+`owned_projects = db.relationship("Project", back_populates="owner")` <br/>
 `teams = db.relationship("Team", back_populates="members")`
 
 # **`projects`**
@@ -28,11 +28,11 @@
 | priorityId    | integer  | not null |
 | ownerId  | integer  | not null |
 
-`priority = db.relationship("Priority", back_populates="projects")`
-`owner = db.relationship("User", back_populates="owned_projects")`
-`status = db.relationship("Status", back_populates="projects")`
-`tasks = db.relationship("Task, back_populates="project", cascade="all, delete-orphan")`
-`team = db.relationship("Team", back_populates="project", cascade="all, delete-orphan")`
+`priority = db.relationship("Priority", back_populates="projects")` <br/>
+`owner = db.relationship("User", back_populates="owned_projects")` <br/>
+`status = db.relationship("Status", back_populates="projects")` <br/>
+`tasks = db.relationship("Task, back_populates="project", cascade="all, delete-orphan")` <br/>
+`team = db.relationship("Team", back_populates="project", cascade="all, delete-orphan")` <br/>
 
 # **`tasks`**
 | column name | data type | details |
@@ -48,12 +48,12 @@
 | assigneeId    | integer  | not null |
 | assignerId  | integer  | not null |
 
-`status = db.relationship("Status", back_populates="tasks")`
-`priority = db.relationship("Priority", back_populates="tasks")`
-`assigner = db.relationship("User", foreign_keys=[assigner_id])`
-`assignee = db.relationship("User", foreign_keys=[assignee_id])`
-`project = db.relationship("Project", back_populates="tasks")`
-`comments = db.relationship("Comment", back_populates="task", cascade="all, delete-orphan")`
+`status = db.relationship("Status", back_populates="tasks")` <br/>
+`priority = db.relationship("Priority", back_populates="tasks")` <br/>
+`assigner = db.relationship("User", foreign_keys=[assigner_id])` <br/>
+`assignee = db.relationship("User", foreign_keys=[assignee_id])` <br/>
+`project = db.relationship("Project", back_populates="tasks")` <br/>
+`comments = db.relationship("Comment", back_populates="task", cascade="all, delete-orphan")` <br/>
 
 # **`teams`**
 | column name | data type | details |
@@ -62,8 +62,8 @@
 | project_id   | integer   | not null |
 | member_id    | integer  | not null |
 
-`project = db.relationship("Project", back_populates="team")`
-`members = db.relationship("User", back_populates = "teams")`
+`project = db.relationship("Project", back_populates="team")` <br/>
+`members = db.relationship("User", back_populates = "teams")` <br/>
 
 # **`priorities`**
 | column name | data type | details |
@@ -71,8 +71,8 @@
 | id   | integer   | pk, not null |
 | name   | varchar(20)  | unique, not null |
 
-`projects = db.relationship("Project", back_populates="priority")`
-`tasks = db.relationship("Task", back_populates="priority")`
+`projects = db.relationship("Project", back_populates="priority")` <br/>
+`tasks = db.relationship("Task", back_populates="priority")` <br/>
 
 # **`statuses`**
 | column name | data type | details |
@@ -80,8 +80,8 @@
 | id   | integer   | pk, not null |
 | name   | varchar(20)  | unique, not null |
 
-`tasks = db.relationship("Task", back_populates="status")`
-`projects = db.relationship("Project", back_populates="status")`
+`tasks = db.relationship("Task", back_populates="status")` <br/>
+`projects = db.relationship("Project", back_populates="status")` <br/>
 
 # **`comments`**
 | column name | data type | details |
@@ -92,5 +92,5 @@
 | task_id   | integer    | not null |
 | author_id   | integer    | not null |
 
-`task = db.relationship("Task", back_populates="comments")`
-`author = db.relationship("User")`
+`task = db.relationship("Task", back_populates="comments")` <br/>
+`author = db.relationship("User")` <br/>
