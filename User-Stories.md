@@ -72,6 +72,7 @@ As an authorized user, I should be able to create a project.
   * Priority (Low, Medium, High) (select dropdown)
   * Status (off track, at risk, on track) (select dropdown)
   * Teammates (team User Stories described in Teams section)
+  * Private / Public (boolean check box)
 * Acceptance Criteria:
   * There should be a form modal with appropriate fields as described above
   * All fields are required
