@@ -184,46 +184,45 @@ As an authorized user, I should be able to edit tasks assigned to me, so I can u
 
 ### Delete Task
 As an authorized user, I can delete any tasks assigned to me, so that  I can remove tasks that is not needed
-There will be a delete button on each row for each task
-Clicking the button should prompt a delete confirmation modal
-	Acceptance Criteria:
-Confirming the delete should successfully delete the task off of the table and the project
-There should also be a cancel button on the confirmation modal
+* There will be a delete button on each row for each task
+  * Clicking the button should prompt a delete confirmation modal
+* Acceptance Criteria:
+  * Confirming the delete should successfully delete the task off of the table and the project
+  * There should also be a cancel button on the confirmation modal
 
 # Profile Page
 ### Viewing Profile Page
 As an authorized user, I should be able to navigate to my profile page, so that I can see the information associated with my account 
-
-	Acceptance Criteria:
-I should be able to see the full name of the user, the email address, private/public tasks (if I am the user - private too), description/bio
+* Acceptance Criteria:
+  * I should be able to see the full name of the user, the email address, private/public tasks (if I am the user - private too), description/bio
 
 ### Updating Profile Page
 As an authorized user, I should be able to edit to my profile page, so that I can update  the information associated with my account 
 
-	Acceptance Criteria:
-I should be able to edit all attributes of the profile (except tasks and email address)
+* Acceptance Criteria:
+  * I should be able to edit all attributes of the profile (except tasks and email address)
 
 # Authentication and Setup
-Replace default README File
+* Replace default README File
 
-As a Project Manager, I want to see a completed README file
-So that I can understand more about the application
-Acceptance Criteria:
-Readme is located at the root of the project, the file has been updated with the info from the wiki. 
+* As a Project Manager, I want to see a completed README file
+  * So that I can understand more about the application
+* Acceptance Criteria:
+  * Readme is located at the root of the project, the file has been updated with the info from the wiki. 
 
-Replace default favicon file
-As a project manager, I want to see an updated favicon
-So that I can easily identify the application in the list of tabs
-Acceptance Criteria
-Favicon has been updated from the default icon provided by the project starter
+* Replace default favicon file
+* As a project manager, I want to see an updated favicon
+  * So that I can easily identify the application in the list of tabs
+* Acceptance Criteria
+  * Favicon has been updated from the default icon provided by the project starter, with Esena's logo
 
 # Side Navigation Bar
 As a User, I want to see a side navigation bar at the side of the page, that persists across all views
-So that I can easily navigate around the website
-The side navigation bar will contain 
-Home Page
-My Projects
-My Tasks
-My Calendar
-Log Out button (under the divider)
-About (button at the bottom)
+* So that I can easily navigate around the website
+* The side navigation bar will contain 
+  * Home Page
+  * My Projects
+  * My Tasks
+  * My Calendar
+  * Log Out button (under the divider)
+  * About (button at the bottom)
