@@ -7,4 +7,4 @@ List of Esena application features.
 
 ## [Database Schema]()
 
-## [User Stories] (https://github.com/vee-alianza/Esena/wiki/User-Stories)
+## [User Stories](https://github.com/vee-alianza/Esena/wiki/User-Stories)
