@@ -5,9 +5,9 @@ As an unregistered user, I want to be able to see the sign up links, login links
 
 ### Sign Up
 As an unregistered user, I want to be able navigate to the sign up route to register for an account
-I would like to input my full name, email address, password, and confirm password
-The website should log me in upon successful registration
-Website should inform me of any validation errors
+* I would like to input my full name, email address, password, and confirm password
+   * The website should log me in upon successful registration
+      *Website should inform me of any validation errors
 	Acceptance Criteria:
 When the new user is on the /signup page:
 A Sign-Up button is displayed on the navigation bar when the user is not logged in
