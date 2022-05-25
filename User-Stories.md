@@ -103,6 +103,15 @@ As an authorized user, I should be able to view the project details on the proje
   * Teammates should be displayed with their full name with their occupation
     * There should be an edit option (if i am the project owner) that to add or remove team members as described in the Team User Stories
 
+As an authorized user, I should be able to view all the projects that I am assigned to and the ones I have completed and archived.
+* My projects page should have an In Progress tab and Archived tab.
+   * The In Progress tab should show the following details:
+      * Project Name
+      * Description
+      * End Date
+      * Priority
+      * Status
+   * The Archived tab should show the same details as the In Progress tab, but only show the archived projects
 
 ### Update Project
 As an authorized user and project owner, I should be able to edit the project details on the project page. 
