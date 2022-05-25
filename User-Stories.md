@@ -8,54 +8,54 @@ As an unregistered user, I want to be able navigate to the sign up route to regi
 * I would like to input my full name, email address, password, and confirm password
    * The website should log me in upon successful registration
       *Website should inform me of any validation errors
-	Acceptance Criteria:
-When the new user is on the /signup page:
-A Sign-Up button is displayed on the navigation bar when the user is not logged in
-Upon clicking the “Sign Up” button, the user is redirected to 
+* Acceptance Criteria:
+   * When the new user is on the /signup page:
+      * A Sign-Up button is displayed on the navigation bar when the user is not logged in
+      * Upon clicking the “Sign Up” button, the user is redirected to 
 	
 
 ### Log In
 As a registered user, I want to be able to be authenticated into the application by logging in
-I would like to enter my email address and password into the log in page
-Website should log me in upon successful login
-Website should inform me of any validation errors
+* I would like to enter my email address and password into the log in page
+   * Website should log me in upon successful login
+   * Website should inform me of any validation errors
 
 ### Demo Login
 As a demo user, I would like to be authenticated without having to register or log in, by clicking a demo user button, which is clear and visible in the navigation bar.
-I should be able to have full access to all features (as appropriate) 
+* I should be able to have full access to all features (as appropriate) 
 
 ### Log Out
 As an authorized user, I would like to be able to log out of the application, so that I can ensure that my information and projects are secure.
-I should be able to log out by pressing a button in the navigation 
-Website should redirect me to the splash page upon successful completion
-I should not be able to access any features until logging in again
+* I should be able to log out by pressing a button in the navigation 
+   * Website should redirect me to the splash page upon successful completion
+   * I should not be able to access any features until logging in again
 
 # Teams
 ### Create Team
 As an authorized user, I should be able to create a team at the project creation.
-I will be able to add teammates by email address to my project. As the project owner, I will be the only one that can add or delete teammates from my project
-Upon successful creation of project, the team is created
-	Acceptance Criteria: 
-There should be one input field in the project creation form that allows me to search and add team members
-You can submit any number of teammates in that field by adding their email address
-The search box will be a dynamic search that displays matching users from our available users state
-If no users exist from the search, there will not be a user available to select (“No user found”) and the submit button is disabled
-Upon searching and selecting team member, there is a div/ul above the search input box that displays the team member
+* I will be able to add teammates by email address to my project. As the project owner, I will be the only one that can add or delete teammates from my project
+   * Upon successful creation of project, the team is created
+* Acceptance Criteria: 
+   * There should be one input field in the project creation form that allows me to search and add team members
+     * You can submit any number of teammates in that field by adding their email address
+     * The search box will be a dynamic search that displays matching users from our available users state
+       * If no users exist from the search, there will not be a user available to select (“No user found”) and the submit button is disabled
+     * Upon searching and selecting team member, there is a div/ul above the search input box that displays the team member
 
 ### View Team
 As an authorized user, I can see the team members under the project (public projects only) overview, or the projects I am assigned to.
-Under a project, I can see the team members listed by full name
-I can click on the full name and navigate to that user’s profile page
-Acceptance Criteria:
-On the project overview tab, we can see the project members listed by Full Name
-Project member names are clickable to view profiles
+* Under a project, I can see the team members listed by full name
+   * I can click on the full name and navigate to that user’s profile page
+* Acceptance Criteria:
+   * On the project overview tab, we can see the project members listed by Full Name
+      * Project member names are clickable to view profiles
 
 ### Update Team
 As the team / project owner, I can invite new people or remove team members from the team.
-To edit the team, I should be able to navigate to the project overview page and invite new members and delete members
-I can only delete other members off the team, not myself
-Acceptance Criteria:
-Project overview page, where it shows the team members, has an option to edit the team. There, the Project Owner is able to add members with the search input bar and delete members by clicking on the “X” buttons by their names
+* To edit the team, I should be able to navigate to the project overview page and invite new members and delete members
+   * I can only delete other members off the team, not myself
+* Acceptance Criteria:
+  * Project overview page, where it shows the team members, has an option to edit the team. There, the Project Owner is able to add members with the search input bar and delete members by clicking on the “X” buttons by their names
 
 ### Delete Team
 As the team / project owner, if I delete the project, the team is deleted.
@@ -65,16 +65,16 @@ As the team / project owner, if I delete the project, the team is deleted.
 # Projects
 ### Create Project
 As an authorized user, I should be able to create a project.
-In the project creation form, I should be able to set the following attributes:
-Name (Input Field)
-Description (Textarea Field)
-Start Date / End Date (calendar input)
-Priority (Low, Medium, High) (select dropdown)
-Status (off track, at risk, on track) (select dropdown)
-Teammates (team User Stories described in Teams section)
-	Acceptance Criteria:
-There should be a form modal with appropriate fields as described above
-All fields are required
+* In the project creation form, I should be able to set the following attributes:
+  * Name (Input Field)
+  * Description (Textarea Field)
+  * Start Date / End Date (calendar input)
+  * Priority (Low, Medium, High) (select dropdown)
+  * Status (off track, at risk, on track) (select dropdown)
+  * Teammates (team User Stories described in Teams section)
+* Acceptance Criteria:
+  * There should be a form modal with appropriate fields as described above
+  * All fields are required
 The form should clearly indicate what type of data is required (should be placeholders in the fields describing what to input)
 If the form is submitted with incorrect input, the form should be rendered with error messages and pre-populated input fields with previous values
 Submit and Cancel buttons at the bottom of the form
