@@ -2,7 +2,20 @@
 As an unregistered user, I want to be able to see the sign up links, login links, and demo user options in the navigation bar, as well as a summary feature / about.
 * I would like to be informed about what the application generally is and any previews of its features before signing up
 
-# Authentication
+# Authentication and Setup
+* Replace default README File
+
+* As a Project Manager, I want to see a completed README file
+  * So that I can understand more about the application
+* Acceptance Criteria:
+  * Readme is located at the root of the project, the file has been updated with the info from the wiki. 
+
+* Replace default favicon file
+* As a project manager, I want to see an updated favicon
+  * So that I can easily identify the application in the list of tabs
+* Acceptance Criteria
+  * Favicon has been updated from the default icon provided by the project starter, with Esena's logo
+
 ### Sign Up
 As an unregistered user, I want to be able navigate to the sign up route to register for an account
 * I would like to input my full name, email address, password, and confirm password
@@ -29,6 +42,17 @@ As an authorized user, I would like to be able to log out of the application, so
 * I should be able to log out by pressing a button in the navigation 
    * Website should redirect me to the splash page upon successful completion
    * I should not be able to access any features until logging in again
+
+# Side Navigation Bar
+As a User, I want to see a side navigation bar at the side of the page, that persists across all views
+* So that I can easily navigate around the website
+* The side navigation bar will contain 
+  * Home Page
+  * My Projects
+  * My Tasks
+  * My Calendar
+  * Log Out button (under the divider)
+  * About (button at the bottom)
 
 # Teams
 ### Create Team
@@ -211,27 +235,8 @@ As an authorized user, I should be able to edit to my profile page, so that I ca
 * Acceptance Criteria:
   * I should be able to edit all attributes of the profile (except tasks and email address)
 
-# Authentication and Setup
-* Replace default README File
+# About Page
+As a Developer I want to display links to my GitHub and LinkedIn profiles so recruiters could easily find my other projects
 
-* As a Project Manager, I want to see a completed README file
-  * So that I can understand more about the application
 * Acceptance Criteria:
-  * Readme is located at the root of the project, the file has been updated with the info from the wiki. 
-
-* Replace default favicon file
-* As a project manager, I want to see an updated favicon
-  * So that I can easily identify the application in the list of tabs
-* Acceptance Criteria
-  * Favicon has been updated from the default icon provided by the project starter, with Esena's logo
-
-# Side Navigation Bar
-As a User, I want to see a side navigation bar at the side of the page, that persists across all views
-* So that I can easily navigate around the website
-* The side navigation bar will contain 
-  * Home Page
-  * My Projects
-  * My Tasks
-  * My Calendar
-  * Log Out button (under the divider)
-  * About (button at the bottom)
+  * There is a link available for authorized and unauthorized users, that is leading to the page containing all creators' links to GitHub and LinkedIn.
