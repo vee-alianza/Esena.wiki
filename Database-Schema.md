@@ -58,12 +58,8 @@
 # **`teams`**
 | column name | data type | details |
 | ----------- | --------- | ------- |
-| id   | integer   | pk, not null |
-| project_id   | integer   | not null |
-| member_id    | integer  | not null |
-
-`project = db.relationship("Project", back_populates="team")` <br/>
-`members = db.relationship("User", back_populates = "teams")` <br/>
+| project_id   | integer   | pk, not null |
+| member_id    | integer  | pk, not null |
 
 # **`priorities`**
 | column name | data type | details |
