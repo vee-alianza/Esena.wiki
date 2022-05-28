@@ -62,38 +62,5 @@
         ],
         teammates: [userId1, userId3]
     },
-    expenses: {
-        byId: {
-            expenseId1: {
-                id,
-                payer_id,
-                bill_id,
-                initial_charge,
-                amount_due,
-                settled,
-                transaction_records = [transactionId1, transactionId2, ...]
-            }, ...
-        },
-        allIds: [expenseId1, expenseId2, ...]
-    },
-    comments: {
-        commentId1: {
-            id,
-            user_id,
-            bill_id,
-            message
-        }, ...
-    },
-    transaction_records: {
-        byId: {
-            transaction_recordId1: {
-                id,
-                payer_id,
-                recipient_id,
-                expense_id,
-                amount_paid
-            }, ...
-        },
-        allIds: [transaction_recordId1, transaction_recordId2, ...]
-    }
+    profiles: {}
 }```
