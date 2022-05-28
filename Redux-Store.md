@@ -8,30 +8,59 @@
             occupation
         }
     },
-    friends: {
-        byId: {
-            friendId1: {
-                id,
-                user_id,
-                friend_id,
-                balance
-            }, ...
-        },
-        allIds: [friendId1, friendId2, ...]
-    },
-    bills: {
-        byId: {
-            billId1: {
-                id,
-                owner_id,
-                total_amount,
+    projects: {
+        joinedProjects: {
+            projectId1: {
                 description,
-                deadline,
-                expenses = [expenseId1, expenseId2, ...],
-                comments = [commentId1, commentId2, ...]
+                start_date,
+                end_date,
+                is_archived,
+                is_private,
+                members: [userId1, userId4]
+                name,
+                owner_id,
+                priority,
+                status,
+                tasks: {}
+            }
+        }
+        ownedProjects: {
+            projectId2: {
+                description,
+                start_date,
+                end_date,
+                is_archived,
+                is_private,
+                members: [userId2, userId3]
+                name,
+                owner_id,
+                priority,
+                status,
+                tasks: {}
+            }       
+        }
+        projects: [{projectId1: {...project}}, {projectId2: {...project}}, {projectId3: {...project}}]
+    }
+    tasks: {
+        assignedTasks: {
+            taskId1: {
+                name,
+                description
             }, ...
         },
-        allIds: [billId1, billId2, ...]
+    },
+    teammates: {
+        allUsers: [
+            userId1: {
+                bio,
+                email,
+                first_name,
+                id,
+                last_name,
+                occupation
+            }, ...
+        ],
+        teammates: [userId1, userId3]
     },
     expenses: {
         byId: {
