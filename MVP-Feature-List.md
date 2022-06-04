@@ -21,7 +21,7 @@
 ## 4. Teams 
 * Users can (CREATE) and view (READ) teams/team members of their own project or any public project
 * User that created the Team (team owner) can (EDIT) and (DELETE) team members by email address
-* Teams are created through the project creation. Users can add as many team members as they wish through email address
+* Teams are created through the project creation. Users can add as many team members as they wish through first and last name
 * Users can view teams by navigating to the project overview and viewing the team members assigned to the project
 
 ## 5. Profile for each user
@@ -42,7 +42,6 @@
 * Users can view the tasks they are assigned
 * Task bar lengths are shown on calendar from max(today, assigned date) to the due date
 * Task bars show the name of the task
-* clicking the task bar should open the task modal where you can edit the task
 
 ### Comments on tasks
 * Users can post comments on a task
